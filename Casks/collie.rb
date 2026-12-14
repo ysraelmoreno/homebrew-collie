@@ -7,7 +7,6 @@ cask "collie" do
   desc "Orchestrator for coding agents in parallel terminals"
   homepage "https://github.com/ysraelmoreno/collie"
 
-  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
